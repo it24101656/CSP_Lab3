@@ -1,8 +1,4 @@
 "Repository Management Lab"
 
-
-
-\## Notes
-
+## Notes
 Update made from main branch.
-
